@@ -21,7 +21,7 @@ Yep. Just like Craft Client/Pro trials, Craft will allow any plugin in the store
 
 ### Subscription sux! Why not allow one-time purchases?
 
-From our perspective, one-time pricing for CMS plugins just isn’t sustainable in the long run. There will always be changes that need to be made, to keep it compatible with the platform, browsers, and other plugins, and to fix bugs and security vulnerabilities (let alone customer support). Keeping up with all of this can be tough, and time consuming, and can easily lead to burnout.
+From our perspective, one-time pricing for CMS plugins just isn’t sustainable in the long run. There will always be changes that need to be made, to keep it compatible with the platform, browsers, and other plugins, and to fix bugs and security vulnerabilities (let alone customer support and new feature development). Keeping up with all of this can be tough, and time consuming, and can easily lead to burnout.
 
 We want to give plugin developers the best chance at running a sustainable business that we can, and _in general_ we think that subscription pricing is the best model. So that’s what we’re launching with.
 
