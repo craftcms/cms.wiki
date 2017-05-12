@@ -2,6 +2,15 @@ We will be launching an official Plugin Store ([#808](https://github.com/craftcm
 
 ---
 
+### Where will the store live?
+
+You will be able to browse, purchase, and install plugins directly within Craft’s Control Panel. We will also be introducing user accounts on craftcms.com (“Craft IDs”) for centralized billing info and license management. That will also be where plugin developers can register their plugins, etc.
+
+Nice-to-have’s:
+
+- Public plugin catalog on craftcms.com
+- Purchasing on craftcms.com (including bulk purchasing)
+
 ### Will free plugins be allowed in the store?
 
 Absolutely!
@@ -24,16 +33,12 @@ Everything will continue to work (including updates), but the Control Panel will
 
 Plugin updates will be handled by Composer, so we can’t put a stop to them. But even if we _could_, we think it’s irresponsible to ever prevent access to updates, because there’s a chance one of those updates may fix a security vulnerability, and keeping people up-to-date with the latest security fixes is much more important than making sure everyone is all paid up.
 
+### Will there be bundles?
+
+Yes, eventually, but probably not for launch.
+
 ### Will there be bulk discounts?
 
-Each plugin will get to choose its pricing tiers, with the general idea that the more licenses you have for a plugin, the cheaper it will get to use it.
+Yes, eventually, but not until we’ve made it possible to buy licenses in bulk on craftcms.com (rather than just one-off licenses within the Control Panel).
 
-We will probably let plugin developers choose the specifics, but a general format that seems to work well in the WordPress ecosystem is:
-
-| Number of licenses | Cost  |
-| ------------------ | ----- |
-| 1                  | $X    |
-| 2-5                | $1.5X |
-| 6-25               | $2.5X |
-
-_Examples: [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/), [WooCommerce Bookings](https://woocommerce.com/products/woocommerce-bookings/), [Gravity Forms](http://www.gravityforms.com/purchase-gravity-forms/), [Restrict Content Pro](https://restrictcontentpro.com/pricing/), [Sugar Event Calendar](https://pippinsplugins.com/products/sugar-event-calendar/), [iThemes Security Pro](https://ithemes.com/security/)._
+When we do, we plan on taking a tiered pricing approach. Plugin developers will be able to define their own tiers, how much they cost, and how many licenses should be included in each tier.
