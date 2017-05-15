@@ -31,7 +31,7 @@ Everything will continue to work (including updates), but the Control Panel will
 
 ### Why not prevent access to updates when a subscription lapses?
 
-Plugin updates will be handled by Composer, so we can’t put a stop to them. But even if we _could_, we think it’s irresponsible to ever prevent access to updates, because there’s a chance one of those updates may fix a security vulnerability, and keeping people up-to-date with the latest security fixes is much more important than making sure everyone has paid up.
+Plugin updates will be handled by Composer, so we can’t put a stop to them. But even if we _could_, we think it’s irresponsible to prevent access to updates, because there’s a chance one of those updates may fix a security vulnerability, and keeping people up-to-date with the latest security fixes is much more important than making sure everyone has paid up.
 
 ### Will there be bundles?
 
