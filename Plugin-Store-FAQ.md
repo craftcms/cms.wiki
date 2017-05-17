@@ -1,4 +1,4 @@
-We will be launching an official Plugin Store ([#808](https://github.com/craftcms/cms/issues/808)) along with Craft 3 GA, which will serve as a directory for all Craft plugins, and a way to purchase subscription licenses for commercial ones. This page serves as a central place to answer common questions we’re getting about it.
+We will be launching an official Plugin Store ([#808](https://github.com/craftcms/cms/issues/808)) along with Craft 3 GA, which will serve as a directory for all Craft plugins, and a way to purchase licenses for commercial ones. This page serves as a central place to answer common questions we’re getting about it.
 
 ---
 
@@ -19,19 +19,29 @@ Absolutely!
 
 Yep. Just like Craft Client/Pro trials, Craft will allow any plugin in the store to be installed and used for free, as long as Craft is running from a non-public domain.
 
-### Subscription sux! Why not allow one-time purchases?
+### How will licensing work?
 
-From our perspective, one-time pricing for CMS plugins just isn’t sustainable in the long run. There will always be changes that need to be made, to keep it compatible with the platform, browsers, and other plugins, and to fix bugs and security vulnerabilities (let alone customer support and new feature development). Keeping up with all of this can be tough, and time consuming, and can easily lead to burnout.
+When you buy a plugin license, it’s yours to use forever, however access to updates will be cut off after one year, at which point you will have the opportunity to buy another year of updates for a renewal fee.
 
-We want to give plugin developers the best chance at running a sustainable business that we can, and _in general_ we think that subscription pricing is the best model. So that’s what we’re launching with.
+### How much will the renewal fees cost?
 
-### What happens if a subscription lapses?
+It’s up to the developer, but we will recommend somewhere between a 50-80% discount on the initial license fee.
 
-Everything will continue to work (including updates), but the Control Panel will notify users about the lapsed subscription (either in a nag alert across the top, or maybe just from the Updates utility).
+### Will I be able to transfer ownership of a license?
 
-### Why not prevent access to updates when a subscription lapses?
+Yep. Initially licenses will be owned by whoever made the purchase, but it will be easy to transfer them to a different account (e.g. your client’s) afterwards.
 
-Plugin updates will be handled by Composer, so we can’t put a stop to them. But even if we _could_, we think it’s irresponsible to prevent access to updates, because there’s a chance one of those updates may fix a security vulnerability, and keeping people up-to-date with the latest security fixes is much more important than making sure everyone has paid up.
+### Will I be able to transfer licenses to a different site?
+
+Yep. Each plugin license can only be used on a one Craft site at a time, but it will be easy to transfer them to new sites.
+
+### Will plugin developers be able to release critical security updates for stale licenses?
+
+Yes. Even if a license is no longer eligible for updates, we will still allow the plugin to receive “build” updates (the `Z` in `X.Y.Z` version numbers).
+
+### How will plugin support work?
+
+That’s up to plugin developers. But we expect plugin developers will choose to only offer support for licenses that are still receiving updates.
 
 ### Will there be bundles?
 
