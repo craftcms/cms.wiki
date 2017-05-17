@@ -43,6 +43,10 @@ Yes. Even if a license is no longer eligible for updates, we will still allow th
 
 That’s up to plugin developers. But we expect plugin developers will choose to only offer support for licenses that are still receiving updates.
 
+### Will plugin developers be able to gift licenses?
+
+Yes, we plan on making this possible at launch.
+
 ### Will there be bundles?
 
 Yes, eventually, but probably not for launch.
