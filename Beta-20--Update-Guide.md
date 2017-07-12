@@ -98,3 +98,5 @@ Beta 20 also makes it possible for users to get in touch with plugin developers 
   ```php
   public $developerEmail = 'you@example.com';
   ```
+
+Finally, be sure to check the Beta 20 [changelog](https://github.com/craftcms/cms/blob/develop/CHANGELOG-v3.md#300-beta20---2017-07-07-critical), as there are a number of removed classes/methods. For the most part they are just meant for internal use, so most plugins shouldn’t be affected, but it’s worth checking anyway.
