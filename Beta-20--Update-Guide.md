@@ -1,4 +1,8 @@
-[Craft 3 Beta 20](https://github.com/craftcms/cms/blob/develop/CHANGELOG-v3.md#300-beta20---2017-07-07-critical) introduced some breaking changes for existing Craft 3 sites. Here’s what you need to know to get your site updated.
+[Craft 3 Beta 20](https://github.com/craftcms/cms/blob/develop/CHANGELOG-v3.md#300-beta20---2017-07-07-critical) introduced some breaking changes for existing Craft 3 sites. This guide covers all the breaking changes, in 3 parts:
+
+- [For Sites](#for-sites)
+- [For Plugins with Multi-Word Handles](#for-plugins-with-multi-word-handles)
+- [For All Plugins](#for-all-plugins)
 
 ## For Sites
 
