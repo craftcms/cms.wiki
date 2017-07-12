@@ -41,7 +41,7 @@ Most plugin-facing breaking changes in Beta 20 only affect plugins with multiple
     },
     ```
 
-3. If your plugin has any `Craft::t()` calls in its PHP code, or `|t` filters in its templates, those will need to be updated so that their first argument 5. (the message category) matches the new plugin handle:
+3. If your plugin has any `Craft::t()` calls in its PHP code, or `|t` filters in its templates, those will need to be updated so that their first argument (the message category) matches the new plugin handle:
 
     ```php
     Craft::t('element-api', 'Some message');
