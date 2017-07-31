@@ -37,15 +37,16 @@ All plugins should make the following changes:
 
     ```php
     // Put these at the top of the file:
-    use craft\events\DefineComponentsEvent;
     use craft\web\twig\variables\CraftVariable;
     use yii\base\Event;
 
     // ...
 
     // Put this within your init() method:
-    Event::on(CraftVariable::class, CraftVariable::EVENT_DEFINE_COMPONENTS, function(DefineComponentsEvent $event) {
-        $event->components['componentName'] = YourVariableClass::class;
+    Event::on(CraftVariable::class, CraftVariable::EVENT_INIT, function(Event $event) {
+        /** @var CraftVariable $variable */
+        $variable = $event->sender;
+        $variable->set('componentName', YourVariableClass::class);
     });
     ```
 
