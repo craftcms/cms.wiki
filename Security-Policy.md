@@ -26,7 +26,7 @@ Pixel & Tonic will assess all submissions and determine if they qualify for a bo
  
 Craft is a self-hosted CMS and vulnerabilities must all be tested against local Craft installations that you own.
  
-Do ***not*** test against [craftcms.com](https://craftcms.com), [pixelandtonic.com](http://pixelandtonic.com/), [craftcommerce.com](https://craftcommerce.com) or any of their subdomains and do ***not*** test against a Craft installation that you do not own. If you do, that is grounds for disqualification.
+Do ***not*** test against [craftcms.com](https://craftcms.com), [pixelandtonic.com](https://pixelandtonic.com), [craftcommerce.com](https://craftcommerce.com) or any of their subdomains and do ***not*** test against a Craft installation that you do not own. If you do, that is grounds for disqualification.
 
 The goal of this program is to find vulnerabilities in Craft itself.  You can install a local copy of Craft by following these [installation instructions](https://craftcms.com/docs/installing).
  
