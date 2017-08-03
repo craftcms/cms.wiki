@@ -10,7 +10,7 @@ While working to identify potential security vulnerabilities in Craft, we ask th
 
 - Share any issues that you discover with us via support@craftcms.com as soon as possible
 - Give us an appropriate amount of time to address any reported issue before making it public
-- Only report issues that are [in scope](/doc/Security-Policy-jEDbPENHSZcPGeMyfNMg4#:h2=Qualifying-Vulnerabilities:)
+- Only report issues that are [in scope](#qualifying)
 - Check our list of [non-qualifying vulnerabilities](#non-qualifying) to make sure that you aren’t spending time chasing down a vulnerability that doesn’t quality for a bounty
 - Provide a quality report with precise explanations and concrete attack scenarios
 
@@ -32,7 +32,7 @@ The goal of this program is to find vulnerabilities in Craft itself.  You can in
  
 ## Rules
  
- You must follow our [Responsible Disclosure Policy](/doc/Security-Policy-jEDbPENHSZcPGeMyfNMg4#:h2=Responsible-Disclosure-Policy:).
+ You must follow our [Responsible Disclosure Policy](#responsible-disclosure-policy).
  
 The vulnerability must be previously unknown to us.  If a duplicate report is submitted while the vulnerability is still in the wild, we will only award a bounty if the duplicate submission provides more information or shows the vulnerability to be more extensive.
  
