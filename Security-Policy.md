@@ -1,41 +1,37 @@
-Pixel & Tonic works very hard to ensure that Craft is 100% safe and secure, but no software is perfect.
- 
-Should you encounter a security vulnerability in Craft, we want to hear from you. We will investigate all legitimate reports and do our best to quickly fix the problem.
- 
-Before submitting a report, please review our guidelines as to what constitutes a security vulnerability and how we'd like you to go about finding them.
- 
-## Responsible Disclosure Policy
- 
+If you discover a security vulnerability in Craft CMS, please review the following guidelines before submitting a report. We take security very seriously, and we do our best to resolve security issues as quickly as possible.
+
+## Guidelines
+
 While working to identify potential security vulnerabilities in Craft, we ask that you:
 
-- Share any issues that you discover with us via support@craftcms.com as soon as possible
-- Give us an appropriate amount of time to address any reported issue before making it public
+- **Privately** share any issues that you discover with us via support@craftcms.com as soon as possible
+- Give us a reasonable amount of time to address any reported issues before publicizing them
 - Only report issues that are [in scope](#qualifying)
 - Check our list of [non-qualifying vulnerabilities](#non-qualifying) to make sure that you aren’t spending time chasing down a vulnerability that doesn’t quality for a bounty
 - Provide a quality report with precise explanations and concrete attack scenarios
 
 ## Bug Bounties
- 
-To show our appreciation for the work it can take to find and report a vulnerability, we’re happy to offer researchers a monetary reward.
- 
-Reward amount may vary depending upon the severity of the vulnerability reported. Our minimum reward is $100 USD and we expect to pay $500+ USD for major vulnerabilities.
-  
-Pixel & Tonic will assess all submissions and determine if they qualify for a bounty. Depending on their impact, not all reported issues may quality for a monetary reward.
- 
-## Scope
- 
-Craft is a self-hosted CMS and vulnerabilities must all be tested against local Craft installations that you own.
- 
-Do ***not*** test against [craftcms.com](https://craftcms.com), [pixelandtonic.com](https://pixelandtonic.com), [craftcommerce.com](https://craftcommerce.com) or any of their subdomains and do ***not*** test against a Craft installation that you do not own. If you do, that is grounds for disqualification.
 
-The goal of this program is to find vulnerabilities in Craft itself.  You can install a local copy of Craft by following these [installation instructions](https://craftcms.com/docs/installing).
- 
+To show our appreciation for the work it can take to find and report a vulnerability, we’re happy to offer researchers a monetary reward.
+
+Reward amounts vary depending upon the severity. Our minimum reward for a qualifying vulnerability report is $100 USD and we expect to pay $500+ USD for major vulnerabilities.
+
+We will assess all submissions and determine if they qualify for a bounty. Depending on their impact, not all reported issues may quality for a monetary reward.
+
+## Scope
+
+Craft is a self-hosted CMS and vulnerabilities must all be tested against local Craft installations that you own.
+
+Do **not** test against [craftcms.com](https://craftcms.com), [pixelandtonic.com](https://pixelandtonic.com), [craftcommerce.com](https://craftcommerce.com) or any of their subdomains and do **not** test against a Craft installation that you do not own. If you do, that is grounds for disqualification.
+
+The goal of this program is to find vulnerabilities in Craft itself. You can install a local copy of Craft by following these [installation instructions](https://craftcms.com/docs/installing).
+
 ## Rules
- 
- You must follow our [Responsible Disclosure Policy](#responsible-disclosure-policy).
- 
-The vulnerability must be previously unknown to us.  If a duplicate report is submitted while the vulnerability is still in the wild, we will only award a bounty if the duplicate submission provides more information or shows the vulnerability to be more extensive.
- 
+
+You must follow our [Guidelines](#guidelines).
+
+The vulnerability must be previously unknown to us. If a duplicate report is submitted while the vulnerability is still in the wild, we will only award a bounty if the duplicate submission provides more information or shows the vulnerability to be more extensive.
+
 Craft relies on 3rd party software for some operations. Vulnerabilities in any Craft’s dependencies might qualify if they affect a typical Craft installation.
 
 ## Vulnerabilities
