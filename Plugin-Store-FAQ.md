@@ -18,7 +18,7 @@ The Plugin Store will launch in two phases:
 
 - You will be able to browse, purchase, and install plugins directly within Craft’s Control Panel.
 - A public catalog of plugins will be available at plugins.craftcms.com.
-- Users will be able to manage their licenses, and developers will be able to manager their plugins, from id.craftcms.com.
+- Users will be able to manage their licenses, and developers will be able to manage their plugins, from id.craftcms.com.
 
 ### Will free plugins be allowed in the store?
 
