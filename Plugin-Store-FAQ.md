@@ -26,7 +26,7 @@ Absolutely!
 
 ### Can plugins have different pricing tiers?
 
-Yes, we plan on making it possible for plugins to define multiple “editions”, similar to Craft’s Personal, Client, and Pro editions. Each edition would get its own price point (including a free tier, if desired), and plugins will be able to identify which tier is currently “installed” and toggle which features are available based on that.
+Yes, we plan on making it possible for plugins to define multiple “editions”, similar to Craft’s Personal, Client, and Pro editions. Each edition would get its own price point (including a free tier, if desired), and plugins will be able to identify which tier is currently active and toggle which features are available based on that.
 
 ### Will plugin developers be able to change their prices?
 
