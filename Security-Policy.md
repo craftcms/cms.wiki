@@ -35,6 +35,7 @@ We are only interested in vulnerabilities that affect Craft CMS itself, tested a
 - Physical attacks against Craft installations
 - Attacks involving physical access to a user’s device, or involving a device or network that is already seriously compromised (e.g. [man-in-the-middle attacks](https://en.wikipedia.org/wiki/Man-in-the-middle_attack))
 - Attacks that are the result of a 3rd party Craft plugin should be reported to the plugin’s author
+- Attacks that are the result of a 3rd party library should be reported to the library maintainers
 - Bugs that rely on an unlikely user interaction (i.e. the user effectively attacking themselves)
 - Disclosure of tools or libraries used by Craft and/or their versions
 - Issues that are the result of a user doing something silly (like sharing their password publicly)
