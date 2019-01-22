@@ -52,7 +52,7 @@ We are only interested in vulnerabilities that affect Craft CMS itself, tested a
 
 To show our appreciation for the work it can take to find and report a vulnerability, we’re happy to offer researchers a monetary reward.
 
-Reward amounts vary depending upon the severity. Our minimum reward for a qualifying vulnerability report is $100 USD and we expect to pay $500+ USD for major vulnerabilities.
+Reward amounts vary depending upon the severity. Our minimum reward for a qualifying vulnerability report is $50 USD and we expect to pay $500+ USD for major vulnerabilities.
 
 A report will qualify for a bounty if:
 
