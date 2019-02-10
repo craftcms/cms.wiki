@@ -4,7 +4,7 @@ If you discover a security vulnerability in Craft CMS, please review the followi
 
 While working to identify potential security vulnerabilities in Craft, we ask that you:
 
-- **Privately** share any issues that you discover with us via support@craftcms.com as soon as possible.
+- **Privately** share any issues that you discover with us via [craftcms.com/contact](https://craftcms.com/contact) as soon as possible.
 - Give us a reasonable amount of time to address any reported issues before publicizing them.
 - Only report issues that are [in scope](#scope).
 - Provide a quality report with precise explanations and concrete attack scenarios.
@@ -26,7 +26,7 @@ We are only interested in vulnerabilities that affect Craft CMS itself, tested a
 
 - Reports from automated tools or scanners
 - Theoretical attacks without actual proof of exploitability
-- Attacks that can be guarded against by following our [security recommendations](https://craftcms.com/support/securing-craft).
+- Attacks that can be guarded against by following our [security recommendations](https://craftcms.com/guides/securing-craft).
 - Server configuration issues outside of Craft’s control
 - [Denial of Service](https://en.wikipedia.org/wiki/Denial-of-service_attack) attacks
 - [Brute force attacks](https://en.wikipedia.org/wiki/Brute-force_attack) (e.g. on password or token hashes)
