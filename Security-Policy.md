@@ -11,7 +11,7 @@ While working to identify potential security vulnerabilities in Craft, we ask th
 
 ## Scope
 
-We are only interested in vulnerabilities that affect Craft CMS itself, tested against **your own local installation of the software**, running the latest version. You can install a local copy of Craft by following these [installation instructions](https://craftcms.com/docs/installing). Do **not** test against any Craft installation that you don’t own, including [craftcms.com](https://craftcms.com) or [demo.craftcms.com](https://demo.craftcms.com].
+We are only interested in vulnerabilities that affect Craft CMS itself, tested against **your own local installation of the software**, running the latest version. You can install a local copy of Craft by following these [installation instructions](https://craftcms.com/docs/installing). Do **not** test against any Craft installation that you don’t own, including [craftcms.com](https://craftcms.com) or [demo.craftcms.com](https://demo.craftcms.com).
 
 ### Qualifying Vulnerabilities
 
