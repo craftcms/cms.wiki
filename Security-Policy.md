@@ -8,10 +8,11 @@ While working to identify potential security vulnerabilities in Craft, we ask th
 - Give us a reasonable amount of time to address any reported issues before publicizing them.
 - Only report issues that are [in scope](#scope).
 - Provide a quality report with precise explanations and concrete attack scenarios.
+- Make sure the version of Craft and Commerce you are testing against is receiving security updates: https://craftcms.com/knowledge-base/supported-versions
 
 ## Scope
 
-We are only interested in vulnerabilities that affect Craft CMS itself, tested against **your own local installation of the software**, running the latest version. You can install a local copy of Craft by following these [installation instructions](https://craftcms.com/docs/installing). Do **not** test against any Craft installation that you don’t own, including [craftcms.com](https://craftcms.com) or [demo.craftcms.com](https://demo.craftcms.com).
+We are only interested in vulnerabilities that affect Craft CMS itself, tested against **your own local installation of the software**, running the latest version. You can install a local copy of Craft by following these [installation instructions](https://docs.craftcms.com/v3/installation.html). Do **not** test against any Craft installation that you don’t own, including [craftcms.com](https://craftcms.com) or [demo.craftcms.com](https://demo.craftcms.com).
 
 ### Qualifying Vulnerabilities
 
@@ -36,7 +37,7 @@ We are only interested in vulnerabilities that affect Craft CMS itself, tested a
 - Attacks involving physical access to a user’s device, or involving a device or network that is already seriously compromised (e.g. [man-in-the-middle attacks](https://en.wikipedia.org/wiki/Man-in-the-middle_attack))
 - Attacks that are the result of a 3rd party Craft plugin should be reported to the plugin’s author
 - Attacks that are the result of a 3rd party library should be reported to the library maintainers
-- Bugs that rely on an unlikely user interaction (i.e. the user effectively attacking themselves)
+- Bugs that rely on unlikely user interactions (i.e. the user effectively attacking themselves)
 - Disclosure of tools or libraries used by Craft and/or their versions
 - Issues that are the result of a user doing something silly (like sharing their password publicly)
 - Missing security headers which do not lead directly to a vulnerability via proof of concept
